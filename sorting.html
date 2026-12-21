@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sorting Visualizer | AlgoVision</title><link rel="stylesheet" href="css/global.css"><link rel="stylesheet" href="css/navbar.css"><link rel="stylesheet" href="css/sorting.css"><link rel="stylesheet" href="css/responsive.css"></head>
+<body data-page="sorting">
+<header id="navbar"></header>
+<main class="container visualizer-page">
+  <div class="page-heading"><div><span class="eyebrow">Visual Lab</span><h1>Sorting Visualizer</h1></div><span class="status-pill" id="status">Ready</span></div>
+  <div class="sorting-layout">
+    <aside class="control-card card">
+      <h3>Controls</h3>
+      <label>Algorithm<select id="algorithm"><option value="bubble">Bubble Sort</option><option value="selection">Selection Sort</option><option value="insertion">Insertion Sort</option><option value="merge">Merge Sort</option><option value="quick">Quick Sort</option></select></label>
+      <label>Array size <span id="sizeValue">20</span><input id="size" type="range" min="5" max="40" value="20"></label>
+      <label>Animation speed <span id="speedValue">Medium</span><input id="speed" type="range" min="1" max="5" value="3"></label>
+      <button class="btn btn-primary" id="random">Generate Random Array</button>
+      <label>Custom array<input id="custom" placeholder="10, 25, 5, 40, 15"></label>
+      <button class="btn btn-secondary" id="applyCustom">Apply Custom Array</button>
+      <div class="playback">
+        <button class="btn btn-primary" id="start">▶ Start</button><button class="btn btn-secondary" id="pause">Ⅱ Pause</button>
+        <button class="icon-btn" id="previous" title="Previous step">‹</button><button class="icon-btn" id="next" title="Next step">›</button><button class="icon-btn" id="reset" title="Reset">↺</button>
+      </div>
+    </aside>
+    <section class="workspace">
+      <div class="stats-row card">
+        <div><span>Comparisons</span><strong id="comparisons">0</strong></div><div><span id="writeLabel">Swaps</span><strong id="writes">0</strong></div>
+        <div><span>Current step</span><strong id="currentStep">0</strong></div><div><span>Total steps</span><strong id="totalSteps">0</strong></div>
+      </div>
+      <div class="bars-card card"><div class="legend"><span><i class="default"></i>Default</span><span><i class="compare"></i>Comparing</span><span><i class="swap"></i>Swapping</span><span><i class="pivot"></i>Pivot</span><span><i class="sorted"></i>Sorted</span></div><div id="bars" class="bars" aria-label="Sorting visualization"></div></div>
+      <div class="explanation card"><b>Current operation</b><p id="explanation">Generate an array and select Start to begin.</p></div>
+    </section>
+  </div>
+  <div class="detail-grid">
+    <section class="card panel"><h3>Pseudocode</h3><pre id="pseudocode"></pre></section>
+    <section class="card panel"><h3>Complexity</h3><div id="complexity"></div></section>
+  </div>
+</main>
+<footer id="footer"></footer>
+<script type="module" src="js/sorting/sortingVisualizer.js"></script>
+</body></html>

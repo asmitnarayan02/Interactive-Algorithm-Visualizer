@@ -1,0 +1,14 @@
+@media (max-width:1050px) {
+  .nav-links a { padding:8px 7px; } .feature-grid { grid-template-columns:repeat(2,1fr); }
+  .hero { grid-template-columns:1fr  .75fr; gap:30px; }
+}
+@media (max-width:760px) {
+  .container { width:min(100% - 24px,1180px); }
+  .navbar { height:64px; } .nav-inner { gap:8px; }
+  .menu-toggle { display:block; } .nav-links { display:none; position:absolute; top:64px; left:12px; right:12px; padding:10px; background:var(--card); border:1px solid var(--border); border-radius:12px; box-shadow:var(--shadow); }
+  .nav-links.open { display:grid; } .nav-links a { padding:12px; }
+  .hero { min-height:auto; grid-template-columns:1fr; padding:45px 0 20px; } .hero-visual { height:280px; }
+  .feature-grid,.steps-grid,.featured-grid { grid-template-columns:1fr; }
+  .feature-card p { min-height:auto; } .steps-grid article { border-left:0; border-bottom:1px solid var(--border); }
+  .footer-inner { flex-direction:column; justify-content:center; text-align:center; gap:4px; padding:18px 0; }
+}

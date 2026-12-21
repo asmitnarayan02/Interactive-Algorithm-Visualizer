@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="AlgoVision - Interactive algorithm visualizer">
+  <title>AlgoVision | Algorithm Visualizer</title>
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="dashboard">
+  <header id="navbar"></header>
+  <main class="container">
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">Interactive DSA learning</span>
+        <h1>Understand Algorithms Through <span>Visualization</span></h1>
+        <p>Explore sorting, searching, and pathfinding algorithms with interactive animations and step-by-step explanations.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="sorting.html">Start Visualizing</a>
+          <a class="btn btn-secondary" href="learn.html">Explore Algorithms</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="Animated sorting preview">
+        <div class="preview-bars">
+          <i style="height:42%"></i><i style="height:72%"></i><i style="height:55%"></i><i style="height:88%"></i><i style="height:66%"></i><i style="height:35%"></i><i style="height:78%"></i><i style="height:48%"></i>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading"><span>Explore</span><h2>Visualization modules</h2></div>
+      <div class="feature-grid">
+        <article class="feature-card"><div class="feature-icon purple">▥</div><h3>Sorting Algorithms</h3><p>Compare swaps, writes, pivots, and merge operations step by step.</p><a href="sorting.html">Explore Sorting <span>→</span></a></article>
+        <article class="feature-card"><div class="feature-icon blue">⌕</div><h3>Searching Algorithms</h3><p>Trace linear and binary search with live pointers and counters.</p><a href="searching.html">Explore Searching <span>→</span></a></article>
+        <article class="feature-card"><div class="feature-icon green">#</div><h3>Pathfinding Algorithms</h3><p>Draw mazes and watch graph search strategies discover a route.</p><a href="pathfinding.html">Explore Pathfinding <span>→</span></a></article>
+        <article class="feature-card"><div class="feature-icon orange">≋</div><h3>Algorithm Comparison</h3><p>Run identical input through two sorting algorithms side by side.</p><a href="comparison.html">Compare Algorithms <span>→</span></a></article>
+      </div>
+    </section>
+
+    <section class="section steps-section">
+      <div class="section-heading centered"><span>How it works</span><h2>Learn in three simple steps</h2></div>
+      <div class="steps-grid">
+        <article><b>1</b><h3>Choose an algorithm</h3><p>Select an algorithm and generate or enter custom input.</p></article>
+        <article><b>2</b><h3>Control the execution</h3><p>Play, pause, rewind, or move through every operation.</p></article>
+        <article><b>3</b><h3>Understand the logic</h3><p>Follow pseudocode, explanations, counters, and complexity.</p></article>
+      </div>
+    </section>
+
+    <section class="section featured-section">
+      <div class="section-heading"><span>Featured</span><h2>Popular learning paths</h2></div>
+      <div class="featured-grid">
+        <article><span>Sorting</span><h3>Quick Sort</h3><p>Partition around a pivot and conquer smaller subarrays.</p><a href="sorting.html">Visualize →</a></article>
+        <article><span>Searching</span><h3>Binary Search</h3><p>Eliminate half the sorted search range each step.</p><a href="searching.html">Visualize →</a></article>
+        <article><span>Pathfinding</span><h3>Breadth-First Search</h3><p>Find a shortest path in an unweighted grid.</p><a href="pathfinding.html">Visualize →</a></article>
+      </div>
+    </section>
+  </main>
+  <footer id="footer"></footer>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
